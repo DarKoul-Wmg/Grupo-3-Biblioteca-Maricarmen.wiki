@@ -21,14 +21,14 @@ Welcome to the Grupo-3-Biblioteca-Maricarmen wiki!
 ## 🎨 Look & Feel
 
 You can view the look & feel here:  
-👉 [Look & Feel]()  
+👉 [Look & Feel](https://github.com/DarKoul-Wmg/Grupo-3-Biblioteca-Maricarmen/wiki/Look-and-Feel)  
 
 ---
 
 ## 🧭 Wireframes
 
 Project's wireframes :  
-👉 [View Wireframes]()  
+👉 [View Wireframes](https://github.com/DarKoul-Wmg/Grupo-3-Biblioteca-Maricarmen/wiki/Wireframes)  
 
 
 ---
