@@ -42,7 +42,6 @@ customizable components.
 🔗 Figma Link
 
 View the Figma Design: https://www.figma.com/design/f3cTQggJb9KvGkc2u71qoe/Biblioteca-Mari-Carmen-Design?node-id=0-1&t=TXZWRI0INK4FyBiv-1
-(Replace with the actual link)
 
 ------------------------------------------------------------
 
