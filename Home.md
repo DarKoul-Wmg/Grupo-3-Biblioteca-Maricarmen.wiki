@@ -41,3 +41,6 @@ Project's wireframes :
 ## 🛈 Details
 
 Each exemplar for each cataleg item follows the following format for it's registre code: EX-YYYY-NNNNNN. As an example, this is how it would look for the first exemplar added this year: EX-2025-000001
+
+
+---
